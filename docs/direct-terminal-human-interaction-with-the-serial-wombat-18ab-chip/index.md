@@ -1,0 +1,71 @@
+---
+title: Direct Terminal Human interaction with the Serial Wombat 18AB chip
+---
+
+<div class="guide">
+<h1 id="h.j47sp3qf2b6n">Direct Terminal Human interaction with the Serial Wombat 18AB chip</h1>
+<p class="sw left">The Serial Wombat protocol is an 8 byte protocol.  Each packet must be 8 bytes long.   There are a number of commands which use entirely ASCII-range input and representation, which allows a human to send and receive information from the Serial Wombat 18AB chip over UART from a terminal program.   This is intended for testing and experimentation, and is not designed to be used as a primary method of interfacing.   </p>
+<p class="sw left">To communicate with a Serial Wombat 18AB chip use an FTDI or similar USB to UART adapter, and ensure that the address pin on the Serial Wombat 18AB chip is grounded at power up.  Open the UART at 115200 bps, 8/N/1 with no flow control.  Ensure that your COM port has been configured for minimal latency / minimal buffering in the Device Manager or your operating system’s equivalent.</p>
+<p class="sw left">The character capital ‘U’ (0x55) and space (0x20) are discarded if they are received as the first byte of a packet.  This allows resynchronization of packets.  It is also why 0x55 is the recommended padding value for unused trailing bytes in protocol packets.    It is recommended to send 8 spaces or U characters after opening the port.</p>
+<p class="sw left">There is no method for canceling an erroneous  partially sent packet.   Any packet which is begun may be acted upon by the Serial Wombat chip after 8 bytes have been received.   This is the major drawback of this feature, and why it is for informal use only.</p>
+<p class="sw left">To send a packet type 8 bytes into the terminal.  The Serial Wombat chip will act on that command and provide an 8 byte response.</p>
+<p class="sw left">The Serial Wombat protocol responds with a packet that starts with ‘E’ and an error code in ASCII when a packet fails internal error checking.</p>
+<p class="sw left">The following ASCII commands are available (<a href="https://github.com/BroadwellConsultingInc/SerialWombat/blob/main/SerialWombat18A_18B/SerialWombat18A_18B.X/protocol.c"><u>see the protocol.c</u></a> file of the Serial Wombat 18AB firmware and search for COMMAND_ASCII  for implementation details):</p>
+<h2 id="h.ziadhd8jzp51">Echo</h2>
+<p class="sw left">Any packet which begins with ‘!’ will be echoed back.  No other action is taken.  This is useful for communication testing.</p>
+<h2 id="h.crizatnjxb1u">Set public data</h2>
+<p class="sw left">  This command allows the public data of a pin to be set.  Maximum allowable data value is 65535 .</p>
+<p class="sw left">			  Echos back response unless error.</p>
+<p class="sw left"> |BYTE 0          |BYTE 1          |BYTE 2          |BYTE 3          |BYTE 4          |BYTE 5          |BYTE 6          |BYTE 7          </p>
+<p class="sw left">  |&#x27;d&#x27;|Pin X 10&#x27;s|Pin X 1&#x27;s|Public Data 10000&#x27;s|Public Data 1000&#x27;s|Public Data 100&#x27;s | Public Data 10&#x27;s | Public Data 1&#x27;s|</p>
+<p class="sw left">Examples:</p>
+<p class="sw left">`d0213143`</p>
+<p class="sw left">Sets pin 2 Public Data to 13143.</p>
+<h2 id="h.p8t7aycwnj6">Read Public data</h2>
+<p class="sw left"> This command allows the public data of a pin to be read.  	</p>
+<p class="sw left">Command:		 </p>
+<p class="sw left">|BYTE 0          |BYTE 1          |BYTE 2          |BYTE 3          |BYTE 4          |BYTE 5          |BYTE 6          |BYTE 7          |</p>
+<p class="sw left"> |&#x27;G&#x27;|Pin X 100&#x27;s |Pin X 10&#x27;s|Pin X 1&#x27;s|&#x27;U&#x27;*|&#x27;U&#x27;*|&#x27;U&#x27;*|&#x27;U&#x27;*|</p>
+<p class="sw left">			 *&#x27;U&#x27; is recommended, but any byte is acceptable</p>
+<p class="sw left">Response:	</p>
+<p class="sw left">|BYTE 0          |BYTE 1          |BYTE 2          |BYTE 3          |BYTE 4          |BYTE 5          |BYTE 6          |BYTE 7          |</p>
+<p class="sw left"> |&#x27;G&#x27;|Pin X 1&#x27;s|&#x27; &#x27;| ASCii DIGIT |ASCii DIGIT |ASCii DIGIT | ASCii DIGIT | ASCii DIGIT |</p>
+<h2 id="h.a9tmtgj03vd9">Set Pin Mode</h2>
+<p class="sw left">  This command allows the pin mode of up to 5 consecutive pins to be set.  Configuration options for some modes (such as servo min / max / repeat) are only available as default configuration in ASCII commands.</p>
+<p class="sw left">|BYTE 0          |BYTE 1          |BYTE 2          |BYTE 3          |BYTE 4          |BYTE 5          |BYTE 6          |BYTE 7          |</p>
+<p class="sw left"> |&#x27;p&#x27;|Pin X 10&#x27;s|Pin X 1&#x27;s|Pin X Setting|Pin X+1 Setting|Pin X+2 Setting|Pin X+3 Setting|Pin X+4 Setting|</p>
+<p class="sw left">Possible Pin Settings:</p>
+<p class="sw left">- &#x27;l&#x27;  (lower case L) Make the pin an Output Low</p>
+<p class="sw left">- &#x27;h&#x27; Make the pin an Output High</p>
+<p class="sw left">- &#x27;a&#x27; Make the pin an Analog Input</p>
+<p class="sw left">- &#x27;d&#x27; Make the pin an Input (with a weak Pull Down)</p>
+<p class="sw left">- &#x27;i&#x27; Make the pin an Input (without a weak Pull Up or Pull Down)</p>
+<p class="sw left">- &#x27;r&#x27; Make the pin a Resistance Input</p>
+<p class="sw left">- &#x27;s&#x27; Make the pin a Servo Controller</p>
+<p class="sw left">- &#x27;u&#x27; Make the pin an Input (with a weak Pull Up)</p>
+<p class="sw left">- &#x27;w&#x27; Make the pin a PWM Output</p>
+<p class="sw left">- &#x27;x&#x27; or &#x27; &#x27; or &#x27;U&#x27; No change</p>
+<p class="sw left">Echos back response unless error.</p>
+<p class="sw left">Examples:</p>
+<p class="sw left">`p021xxxx`</p>
+<p class="sw left">Sets pin 2 high, and doesn&#x27;t change any other pins</p>
+<p class="sw left">`P0910xii`</p>
+<p class="sw left">Sets pin 9 High, pin 10 Low, doesn&#x27;t change pin 11, and sets pins 12 and 13 to inputs</p>
+<h2 id="h.uagtpxp2zise">Reset</h2>
+<p class="sw left"> This command causes an internal reset of the Serial Wombat, similar to one caused by pulling the reset pin low.</p>
+<p class="sw left"> |BYTE 0          |BYTE 1          |BYTE 2          |BYTE 3          |BYTE 4          |BYTE 5          |BYTE 6          |BYTE 7        |</p>
+<p class="sw left"> |&#x27;R&#x27;|&#x27;e&#x27;|&#x27;S&#x27;|&#x27;e&#x27;|&#x27;T&#x27;|&#x27;!&#x27;|&#x27;#&#x27;|&#x27;*&#x27;|</p>
+<p class="sw left"> No response, as Wombat enters reset upon receipt.</p>
+<p class="sw left">Example:</p>
+<p class="sw left">`ReSeT!#*`</p>
+<h2 id="h.gz8kisr3ku8r">Version</h2>
+<p class="sw left">Sends back V followed by 7 characters indicating the model, firmware type and  version number</p>
+<p class="sw left">|BYTE 0          |BYTE 1          |BYTE 2          |BYTE 3          |BYTE 4          |BYTE 5          |BYTE 6          |BYTE 7          |</p>
+<p class="sw left"> |&#x27;V&#x27;|&#x27;U&#x27;*|&#x27;U&#x27;*|&#x27;U&#x27;*|&#x27;U&#x27;*|&#x27;U&#x27;*|&#x27;U&#x27;*|&#x27;U&#x27;*|</p>
+<p class="sw left"> *&#x27;U&#x27; is recommended, but any byte is acceptable</p>
+<p class="sw left">Examples:</p>
+<p class="sw left">`VUUUUUUU`</p>
+<p class="sw left">Will respond </p>
+<p class="sw left">|BYTE 0          |BYTE 1          |BYTE 2          |BYTE 3          |BYTE 4          |BYTE 5          |BYTE 6          |BYTE 7          |</p>
+<p class="sw left"> |&#x27;V&#x27;| ‘S’ for Serial Wombat App or ‘B’ for Boot|  I/O Pin count 10’s | I/O Pin count 1’s |Model  (A,B, etc) | Version 100’s | Version 10’s | Version 1’s |</p>
+</div>

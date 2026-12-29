@@ -1,0 +1,15 @@
+---
+title: Pin Modes
+---
+
+<div class="guide">
+<h1 id="h.570eat8m5397">Pin Modes</h1>
+<p class="sw left">There are multiple pin modes which can be selected for each pin.  Many pin modes can run on any pin.  Some pin modes require enhanced digital performance pins.  Others require analog capable pins.  A few pin modes require specific pin numbers to be used.</p>
+<p class="sw left">All pin modes exist in a single Serial Wombat 18AB build.  The more economical Serial Wombat 8B is not capable of loading all pin modes simultaneously due to limited flash space.  Therefore a number of different builds are available which group pin modes for common use cases.  See the table in the release directory for Serial Wombat 8B firmware for a list of what pin modes are in what build.   It is possible to recompile the firmware to create custom builds.</p>
+<p class="sw left">Most pin modes exist in a single Serial Wombat 8C build.  It lacks some pin modes that require the Serial Wombat 18AB’s more capable internal microcontroller peripherals.</p>
+<p class="sw center"><img loading="lazy" width="154" alt="" src="../assets/df5143525a323bffd705764b.png"></p>
+<p class="sw left">Shown above is the pinout of the Serial Wombat 18AB chip.  The Serial Wombat 18AB has rich hardware peripherals, but not all peripherals are available on all pins.  Consideration of what pin mode to use with which pin can improve system performance.  Pins marked in Green are capable of Analog input functions in addition to digital functions.  Pins marked in brown can tolerate 5 volt digital inputs (input voltage to other pins should not exceed the chip supply voltage, typically 3.3V).  Pins with circles are capable of enhanced digital performance pin modes.</p>
+<p class="sw left">The Serial Wombat 8B chip has equivalent functionality on all pins, with the exception of hardware UART mode which is required to use pin TODO for transmit and TODO for receive.</p>
+<p class="sw left">Many Serial Wombat pin modes (such as Analog Input pin mode or Pulse Measurement pin mode) provide a measurement value that varies depending upon the input.  Many of these pin modes implement the <strong>Processed Input Pin Mode</strong> set of standardized signal measurement features for filtering, averaging, queuing, scaling, min/max tracking and outlier exclusion.  See the Processed Input Pin Mode section for more information.</p>
+<p class="sw left">Many Serial Wombat pin modes (such as PWM output pin mode or Servo output pin mode )  provide an output signal that varies depending on a value either written to that pin’s public data value, or read from another pin’s public data value.  These pins implement the<strong> Scaled Output Pin Mode</strong> extension set of standardized output processing functions.  The Scaled Output Pin Mode extension can scale the input value, invert the input, limit the rate of change of the output, filter the output, control the output via hysteresis, control the output via PID control, and scale the final output.  See the Scaled Output Pin Mode section for more information.</p>
+</div>

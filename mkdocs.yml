@@ -1,41 +1,94 @@
-site_name: Serial Wombat Docs
-site_url: https://docs.serialwombat.com/
-site_description: Choose a Serial Wombat chip, match pin modes to firmware, and connect to Arduino over I2C.
-copyright: Serial Wombat® is a registered trademark of Broadwell Consulting Inc.
+site_name: Serial Wombat®  8B, 8C and 18AB Chip User Guide
 theme:
   name: material
   font: false
   icon:
     logo: material/chip
   features:
-    - navigation.sections
-    - navigation.top
-    - content.code.copy
-    - search.highlight
+  - navigation.indexes
+  - navigation.top
   palette:
     primary: custom
     accent: teal
-extra_css: [style.css]
-markdown_extensions:
-  - tables
-  - attr_list
-  - md_in_html
-  - pymdownx.superfences
-  - pymdownx.highlight
+extra_css:
+- style.css
 nav:
-  - Overview: index.md
-  - Getting started:
-    - Compare chips: chips.md
-    - Arduino and I2C: arduino.md
-    - Troubleshooting: troubleshooting.md
-  - Firmware:
-    - Choose an SW8B image: firmware.md
-    - Pin mode compatibility: modes.md
-  - Applications:
-    - Analog input: analog-input.md
-    - Debounced input: debounced-input.md
-    - Servo control: servo.md
-    - Public data: public-data.md
-  - Reference:
-    - Guides and libraries: resources.md
-    - Arduino API: https://broadwellconsultinginc.github.io/SerialWombatArdLib/
+- index.md
+- overview/index.md
+- serial-wombat-chip-models/index.md
+- serial-wombat-versioning/index.md
+- serial-wombat-18ab-chip-details/index.md
+- serial-wombat-8b-chip-details/index.md
+- serial-wombat-8c-chip-details/index.md
+- arduino/index.md
+- python-micropython-circuitpython-library/index.md
+- csharp-library/index.md
+- sw18ab-circuit-construction/index.md
+- serial-wombat-18ab-pcb-board/index.md
+- sw18ab-xiao-board-pcb0023/index.md
+- serial-wombat-sw18ab-firmware-update-procedure/index.md
+- sw8b-board-variants/index.md
+- serial-wombat-sw8b-firmware-update-procedure/index.md
+- Pin Modes:
+  - pin-modes/index.md
+  - pin-modes/digital-gpio-input-pin-mode-0/index.md
+  - pin-modes/digital-output-pin-mode/index.md
+  - analog-input/index.md
+  - servo/index.md
+  - pin-modes/throughput-consumer-pin-mode/index.md
+  - pin-modes/quadrature-encoder-input-pin-mode/index.md
+  - pin-modes/watchdog-pin-mode/index.md
+  - pin-modes/protected-output-pin-mode/index.md
+  - debounced-input/index.md
+  - pin-modes/tm1637-seven-segment-display-pin-mode/index.md
+  - pin-modes/ws2812-rgb-led-pin-mode-sw18ab-only/index.md
+  - pin-modes/hardware-uart-receive-and-transmit-pin-mode/index.md
+  - pin-modes/software-uart-receive-and-transmit-mode/index.md
+  - pin-modes/processed-input-testing-pin-mode/index.md
+  - pin-modes/matrix-keypad-pin-mode/index.md
+  - pin-modes/pwm-pin-mode/index.md
+  - pin-modes/pulse-timer-pin-mode/index.md
+  - pin-modes/frame-timer-pin-mode/index.md
+  - pin-modes/capacitive-touch-captouch-pin-mode-sw18ab-only/index.md
+  - pin-modes/resistance-input-pin-mode-sw18ab-only/index.md
+  - pin-modes/pulse-on-change-pin-mode/index.md
+  - pin-modes/high-frequency-servo-sw18ab-only/index.md
+  - pin-modes/ultrasonic-distance-sensor-driver/index.md
+  - pin-modes/liquid-crystal-character-lcd-display-driver/index.md
+  - pin-modes/high-speed-clock-sw18ab-only/index.md
+  - pin-modes/high-speed-counter-sw18ab-only/index.md
+  - pin-modes/vga-output-pin-mode-sw18ab-only/index.md
+  - pin-modes/ps2-keyboard-input-mode/index.md
+  - pin-modes/frequency-output-mode/index.md
+  - pin-modes/queued-pulse-output-mode/index.md
+  - pin-modes/ir-receive-mode/index.md
+  - pin-modes/ir-transmit-mode/index.md
+  - pin-modes/blink-mode/index.md
+  - pin-modes/spi-mode/index.md
+  - pin-modes/random-blink-mode/index.md
+  - pin-modes/charlieplex-mode/index.md
+- serial-wombat-pin-to-pin-interactions/index.md
+- public-data/index.md
+- processed-input-pin-modes/index.md
+- scaled-output-pin-modes/index.md
+- timing-resource-manager/index.md
+- oscillator-tuning/index.md
+- error-handling/index.md
+- powerup-self-configuration/index.md
+- simultaneous-uart-and-i2c-interfacing-from-2-hosts/index.md
+- direct-terminal-human-interaction-with-the-serial-wombat-18ab-chip/index.md
+- sleep-mode/index.md
+- unique-identifier/index.md
+- serial-wombat-18ab-temperature-sensor/index.md
+- serial-wombat-18ab-and-8b-user-ram-buffer/index.md
+- serial-wombat-18ab-and-8b-user-ram-buffer-queues/index.md
+- serial-wombat-8b-and-18ab-firmware-structure/index.md
+- serial-wombat-18ab-throughput-management/index.md
+- firmware-updates-bootloader/index.md
+- serial-wombat-panel-application/index.md
+- protocol-analyzer/index.md
+- troubleshooting/index.md
+- resources/index.md
+- support-and-technical-assistance/index.md
+- document-revision-history/index.md
+- firmware-revision-history/index.md

@@ -1,0 +1,985 @@
+{
+  "documentId": "1HALZSg9vSa9lSMbJIulVIn3Gp7B18Gb1brAKQQVE670",
+  "entries": [
+    {
+      "id": "h.irb5824ms03i",
+      "title": "Serial Wombat®  8B, 8C and 18AB Chip User Guide",
+      "level": 0,
+      "url": "/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.rcmeothh6i7y",
+      "title": "Table of contents:",
+      "level": 1,
+      "url": "/#h.rcmeothh6i7y",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.j8dy2ucgs6du",
+      "title": "Overview",
+      "level": 1,
+      "url": "/overview/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.s7pkuc1d1rce",
+      "title": "Serial Wombat Chip Models",
+      "level": 1,
+      "url": "/serial-wombat-chip-models/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.w2rndkl7kkj1",
+      "title": "Serial Wombat Versioning",
+      "level": 1,
+      "url": "/serial-wombat-versioning/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.jctwng9dpqt",
+      "title": "Serial Wombat 18AB Chip Details",
+      "level": 1,
+      "url": "/serial-wombat-18ab-chip-details/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.dxdguwwkb6yv",
+      "title": "Serial Wombat 8B Chip Details",
+      "level": 1,
+      "url": "/serial-wombat-8b-chip-details/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ychiush2m1wv",
+      "title": "Serial Wombat 8C Chip Details",
+      "level": 1,
+      "url": "/serial-wombat-8c-chip-details/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.xv59eivuwrpd",
+      "title": "Arduino Library",
+      "level": 1,
+      "url": "/arduino/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.k9m4yk5o1046",
+      "title": "Python / MicroPython /CircuitPython Library",
+      "level": 1,
+      "url": "/python-micropython-circuitpython-library/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.15cv8qfm3z74",
+      "title": "C# library",
+      "level": 1,
+      "url": "/csharp-library/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ibjzh8oavoqm",
+      "title": "SW18AB Circuit Construction",
+      "level": 1,
+      "url": "/sw18ab-circuit-construction/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ff6bah4j6rk8",
+      "title": "Serial Wombat 18AB PCB Board",
+      "level": 1,
+      "url": "/serial-wombat-18ab-pcb-board/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.g009uc3dz9gy",
+      "title": "Basic Assembly",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.g009uc3dz9gy",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.viyd4sdkbzw9",
+      "title": "Address Resistor (optional)",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.viyd4sdkbzw9",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.nbhz6v58w12m",
+      "title": "UART Mode (optional)",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.nbhz6v58w12m",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.44delsjoo8ht",
+      "title": "I2C Pull up resistors (optional)",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.44delsjoo8ht",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.7ug6py59ot5",
+      "title": "5V pins and traces",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.7ug6py59ot5",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.1lujflcqnan5",
+      "title": "5V to 3.3V LDO Regulator circuit (optional)",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.1lujflcqnan5",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.nyyh7xpoqvyv",
+      "title": "FTDI cable connector",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.nyyh7xpoqvyv",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.lc1d8lv7n8ng",
+      "title": "ESP-01 Module connector",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.lc1d8lv7n8ng",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.5n2p41n9vdi1",
+      "title": "Qwiic/Stemma Connector Pads",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.5n2p41n9vdi1",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.d1x6w83kikrl",
+      "title": "OLED / I2C port",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.d1x6w83kikrl",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.hnlr3vqmic10",
+      "title": "Surface mount Resistor / Capacitor alternate pads",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.hnlr3vqmic10",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.v4iw1jaok42j",
+      "title": "Header Pin Connectors",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.v4iw1jaok42j",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.oz9h0jnap91t",
+      "title": "RST Pin",
+      "level": 2,
+      "url": "/serial-wombat-18ab-pcb-board/#h.oz9h0jnap91t",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.aabyuvldgk4l",
+      "title": "SW18AB Xiao Board PCB0023",
+      "level": 1,
+      "url": "/sw18ab-xiao-board-pcb0023/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.j7lio058aawd",
+      "title": "Serial Wombat SW18AB Firmware Update procedure",
+      "level": 1,
+      "url": "/serial-wombat-sw18ab-firmware-update-procedure/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.3cl18hhmp8iq",
+      "title": "Steps to update the Serial Wombat 18AB firmware over I2C with Arduino:",
+      "level": 2,
+      "url": "/serial-wombat-sw18ab-firmware-update-procedure/#h.3cl18hhmp8iq",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.xtljbl3ptfc",
+      "title": "Steps to update the Serial Wombat 18AB firmware over I2C with WombatPanel:",
+      "level": 2,
+      "url": "/serial-wombat-sw18ab-firmware-update-procedure/#h.xtljbl3ptfc",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.hwlrpbanawu5",
+      "title": "Steps to update the Serial Wombat 18AB firmware over I2C with CircuitPython:",
+      "level": 2,
+      "url": "/serial-wombat-sw18ab-firmware-update-procedure/#h.hwlrpbanawu5",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.wxxlqytdoez2",
+      "title": "SW8B Board Variants",
+      "level": 1,
+      "url": "/sw8b-board-variants/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ljcetma2vjoc",
+      "title": "PCB0029 (P29)",
+      "level": 2,
+      "url": "/sw8b-board-variants/#h.ljcetma2vjoc",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.m4s01ueatefj",
+      "title": "Serial Wombat SW8B Firmware Update procedure",
+      "level": 1,
+      "url": "/serial-wombat-sw8b-firmware-update-procedure/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.a16webvi35me",
+      "title": "Available Serial Wombat 8B Builds",
+      "level": 2,
+      "url": "/serial-wombat-sw8b-firmware-update-procedure/#h.a16webvi35me",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.iw2hbbvanw1x",
+      "title": "Steps to update the Serial Wombat 8B firmware over I2C with Arduino:",
+      "level": 2,
+      "url": "/serial-wombat-sw8b-firmware-update-procedure/#h.iw2hbbvanw1x",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.xa8ly94tw8cj",
+      "title": "Steps to update the Serial Wombat 8B firmware over I2C with WombatPanel:",
+      "level": 2,
+      "url": "/serial-wombat-sw8b-firmware-update-procedure/#h.xa8ly94tw8cj",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.adm74mbpv7ws",
+      "title": "Steps to update the Serial Wombat 8B firmware over I2C with CircuitPython:",
+      "level": 2,
+      "url": "/serial-wombat-sw8b-firmware-update-procedure/#h.adm74mbpv7ws",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.570eat8m5397",
+      "title": "Pin Modes",
+      "level": 1,
+      "url": "/pin-modes/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ergdobzd4wsz",
+      "title": "Digital GPIO Input Pin Mode (0)",
+      "level": 2,
+      "url": "/pin-modes/digital-gpio-input-pin-mode-0/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.zi4nsgw6alj9",
+      "title": "Digital Output Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/digital-output-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.vuc34u50hmcb",
+      "title": "Analog Input Pin Mode",
+      "level": 2,
+      "url": "/analog-input/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.brdl3sxhw9g3",
+      "title": "Servo Output Pin Mode",
+      "level": 2,
+      "url": "/servo/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.76r9wady2g4m",
+      "title": "Throughput Consumer Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/throughput-consumer-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.otz19oidbzjy",
+      "title": "Quadrature Encoder Input Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/quadrature-encoder-input-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.k97c3ts8cxy8",
+      "title": "Watchdog Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/watchdog-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.8qap9fg7ooxs",
+      "title": "Protected Output Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/protected-output-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ho1zfoh8db88",
+      "title": "Debounced Input Pin Mode",
+      "level": 2,
+      "url": "/debounced-input/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.lm68332eg71k",
+      "title": "TM1637 Seven Segment Display Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/tm1637-seven-segment-display-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.2qouir1xmhjb",
+      "title": "WS2812 RGB LED Pin Mode (SW18AB only)",
+      "level": 2,
+      "url": "/pin-modes/ws2812-rgb-led-pin-mode-sw18ab-only/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.h6fc93a1i1rz",
+      "title": "Hardware UART Receive and Transmit Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/hardware-uart-receive-and-transmit-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.gk0lawkjffya",
+      "title": "Software UART Receive and Transmit Mode",
+      "level": 2,
+      "url": "/pin-modes/software-uart-receive-and-transmit-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ca1seyijpxc4",
+      "title": "Processed Input Testing Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/processed-input-testing-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.b7rzb5n8rfq9",
+      "title": "Matrix Keypad Pin mode",
+      "level": 2,
+      "url": "/pin-modes/matrix-keypad-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.5htulhgxi1dq",
+      "title": "PWM Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/pwm-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.z6tek5ruh8de",
+      "title": "Pulse Timer Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/pulse-timer-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ocsrbzx2i0aq",
+      "title": "Frame Timer Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/frame-timer-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.cab7o8xe15v5",
+      "title": "Capacitive Touch (CapTouch) Pin Mode (SW18AB Only)",
+      "level": 2,
+      "url": "/pin-modes/capacitive-touch-captouch-pin-mode-sw18ab-only/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.u24w4h3wgwsp",
+      "title": "Resistance Input Pin Mode (SW18AB only)",
+      "level": 2,
+      "url": "/pin-modes/resistance-input-pin-mode-sw18ab-only/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.5wd7uzrrrajg",
+      "title": "Pulse on Change Pin Mode",
+      "level": 2,
+      "url": "/pin-modes/pulse-on-change-pin-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.d3n1iu4tcdfs",
+      "title": "High Frequency Servo (SW18AB only)",
+      "level": 2,
+      "url": "/pin-modes/high-frequency-servo-sw18ab-only/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.qbuzs0haxj6h",
+      "title": "Ultrasonic Distance Sensor Driver",
+      "level": 2,
+      "url": "/pin-modes/ultrasonic-distance-sensor-driver/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.4pawgox7rqhk",
+      "title": "Liquid Crystal Character LCD Display Driver",
+      "level": 2,
+      "url": "/pin-modes/liquid-crystal-character-lcd-display-driver/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.wjbnmg30mhtg",
+      "title": "High Speed Clock  (SW18AB only)",
+      "level": 2,
+      "url": "/pin-modes/high-speed-clock-sw18ab-only/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ydghrym5flhu",
+      "title": "High Speed Counter (SW18AB only)",
+      "level": 2,
+      "url": "/pin-modes/high-speed-counter-sw18ab-only/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.8w4evm1fuatp",
+      "title": "VGA Output Pin Mode (SW18AB only)",
+      "level": 2,
+      "url": "/pin-modes/vga-output-pin-mode-sw18ab-only/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.g61embsk0ni3",
+      "title": "PS2 Keyboard Input Mode",
+      "level": 2,
+      "url": "/pin-modes/ps2-keyboard-input-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.zdvirrr2tphw",
+      "title": "Frequency Output mode",
+      "level": 2,
+      "url": "/pin-modes/frequency-output-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.upd3y2en6geq",
+      "title": "Queued Pulse Output mode",
+      "level": 2,
+      "url": "/pin-modes/queued-pulse-output-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.82pxswo0tpbd",
+      "title": "IR Receive mode",
+      "level": 2,
+      "url": "/pin-modes/ir-receive-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.rj5urmnscpxu",
+      "title": "IR Transmit mode",
+      "level": 2,
+      "url": "/pin-modes/ir-transmit-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.sxsx7pd3nva7",
+      "title": "Blink mode",
+      "level": 2,
+      "url": "/pin-modes/blink-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.kp420d8ouwov",
+      "title": "SPI mode",
+      "level": 2,
+      "url": "/pin-modes/spi-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ums1bi6bqe58",
+      "title": "Random Blink mode",
+      "level": 2,
+      "url": "/pin-modes/random-blink-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.96awd030imcj",
+      "title": "CharliePlex mode",
+      "level": 2,
+      "url": "/pin-modes/charlieplex-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.lo6l1kb2e12a",
+      "title": "Serial Wombat Pin to Pin interactions",
+      "level": 1,
+      "url": "/serial-wombat-pin-to-pin-interactions/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.rveiqb57hac3",
+      "title": "Serial Wombat Public Data Sources",
+      "level": 1,
+      "url": "/public-data/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.1788tt104aso",
+      "title": "Public Data Sources:",
+      "level": 2,
+      "url": "/public-data/#h.1788tt104aso",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.8lovse1gquc6",
+      "title": "SW_DATA_SOURCE_INCREMENTING_NUMBER(65)",
+      "level": 3,
+      "url": "/public-data/#h.8lovse1gquc6",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.uo64c5tmx1qs",
+      "title": "SW_DATA_SOURCE_1024mvCounts(66)",
+      "level": 3,
+      "url": "/public-data/#h.uo64c5tmx1qs",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.x0dpo44yyhv",
+      "title": "SW_DATA_SOURCE_FRAMES_RUN_LSW(67)",
+      "level": 3,
+      "url": "/public-data/#h.x0dpo44yyhv",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.rsnggti61cul",
+      "title": "SW_DATA_SOURCE_FRAMES_RUN_MSW(68)",
+      "level": 3,
+      "url": "/public-data/#h.rsnggti61cul",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.dpy7pefhhy5",
+      "title": "SW_DATA_SOURCE_OVERRUN_FRAMES(69)",
+      "level": 3,
+      "url": "/public-data/#h.dpy7pefhhy5",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.kfo0toj98hob",
+      "title": "SW_DATA_SOURCE_TEMPERATURE(70)",
+      "level": 3,
+      "url": "/public-data/#h.kfo0toj98hob",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.8axepmf1p6q4",
+      "title": "SW_DATA_SOURCE_PACKETS_RECEIVED(71)",
+      "level": 3,
+      "url": "/public-data/#h.8axepmf1p6q4",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.626ghu7kqw71",
+      "title": "SW_DATA_SOURCE_ERRORS(72)",
+      "level": 3,
+      "url": "/public-data/#h.626ghu7kqw71",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.xsnj24o9q6ma",
+      "title": "SW_DATA_SOURCE_FRAMES_DROPPED(73)",
+      "level": 3,
+      "url": "/public-data/#h.xsnj24o9q6ma",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.8l8te0eh7xak",
+      "title": "SW_DATA_SOURCE_SYSTEM_UTILIZATION(74)",
+      "level": 3,
+      "url": "/public-data/#h.8l8te0eh7xak",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.p6s8y76e5mat",
+      "title": "SW_DATA_SOURCE_VCC_mVOLTS(75)",
+      "level": 3,
+      "url": "/public-data/#h.p6s8y76e5mat",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.4ewgk8c4xf9c",
+      "title": "SW_DATA_SOURCE_VBG_COUNTS_VS_VREF(76)",
+      "level": 3,
+      "url": "/public-data/#h.4ewgk8c4xf9c",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.45v640yyjziv",
+      "title": "SW_DATA_SOURCE_RESET_REGISTER(77)",
+      "level": 3,
+      "url": "/public-data/#h.45v640yyjziv",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.cd5rfgohqav2",
+      "title": "SW_DATA_SOURCE_LFSR(78)",
+      "level": 3,
+      "url": "/public-data/#h.cd5rfgohqav2",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.cuwje2yhshb3",
+      "title": "SW_DATA_SOURCE_PIN_0_MV(100)",
+      "level": 3,
+      "url": "/public-data/#h.cuwje2yhshb3",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.spjbnljl92n",
+      "title": "SW_DATA_SOURCE_2HZ_SQUARE(164)",
+      "level": 3,
+      "url": "/public-data/#h.spjbnljl92n",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.xnsdg8xw1kwm",
+      "title": "SW_DATA_SOURCE_2HZ_SAW(165)",
+      "level": 3,
+      "url": "/public-data/#h.xnsdg8xw1kwm",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.oykuo4c4m32w",
+      "title": "SW_DATA_SOURCE_1HZ_SQUARE(167)",
+      "level": 3,
+      "url": "/public-data/#h.oykuo4c4m32w",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.z9c6t7t5ok8",
+      "title": "SW_DATA_SOURCE_1HZ_SAW(168)",
+      "level": 3,
+      "url": "/public-data/#h.z9c6t7t5ok8",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.eh4v19iisxg",
+      "title": "SW_DATA_SOURCE_2SEC_SQUARE(170)",
+      "level": 3,
+      "url": "/public-data/#h.eh4v19iisxg",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.pvaajwi30267",
+      "title": "SW_DATA_SOURCE_2SEC_SAW(171)",
+      "level": 3,
+      "url": "/public-data/#h.pvaajwi30267",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.7dq539s54u7u",
+      "title": "SW_DATA_SOURCE_8SEC_SQUARE(173)",
+      "level": 3,
+      "url": "/public-data/#h.7dq539s54u7u",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.ngr6k911987l",
+      "title": "SW_DATA_SOURCE_8SEC_SAW(174)",
+      "level": 3,
+      "url": "/public-data/#h.ngr6k911987l",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.77hn9vmx2tr9",
+      "title": "SW_DATA_SOURCE_65SEC_SQUARE(176)",
+      "level": 3,
+      "url": "/public-data/#h.77hn9vmx2tr9",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.p49t0vjfvrpm",
+      "title": "SW_DATA_SOURCE_65SEC_SAW(177)",
+      "level": 3,
+      "url": "/public-data/#h.p49t0vjfvrpm",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.k4gfvqkenjcc",
+      "title": "Processed Input Pin Modes",
+      "level": 1,
+      "url": "/processed-input-pin-modes/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.jdy0hhd0k1nk",
+      "title": "Scaled Output Pin Modes",
+      "level": 1,
+      "url": "/scaled-output-pin-modes/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ifw9wayykskg",
+      "title": "Timing Resource Manager",
+      "level": 1,
+      "url": "/timing-resource-manager/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.iaog29os0yog",
+      "title": "Oscillator Tuning",
+      "level": 1,
+      "url": "/oscillator-tuning/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.oay775ybqhxx",
+      "title": "Error Handling",
+      "level": 1,
+      "url": "/error-handling/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.al5vlmyj5t4z",
+      "title": "Serial Wombat Error Codes",
+      "level": 2,
+      "url": "/error-handling/#h.al5vlmyj5t4z",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.jfy64td1qww5",
+      "title": "Powerup Self-Configuration",
+      "level": 1,
+      "url": "/powerup-self-configuration/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.d98r6sclggof",
+      "title": "Simultaneous UART and I2C interfacing from 2 Hosts",
+      "level": 1,
+      "url": "/simultaneous-uart-and-i2c-interfacing-from-2-hosts/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.j47sp3qf2b6n",
+      "title": "Direct Terminal Human interaction with the Serial Wombat 18AB chip",
+      "level": 1,
+      "url": "/direct-terminal-human-interaction-with-the-serial-wombat-18ab-chip/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ziadhd8jzp51",
+      "title": "Echo",
+      "level": 2,
+      "url": "/direct-terminal-human-interaction-with-the-serial-wombat-18ab-chip/#h.ziadhd8jzp51",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.crizatnjxb1u",
+      "title": "Set public data",
+      "level": 2,
+      "url": "/direct-terminal-human-interaction-with-the-serial-wombat-18ab-chip/#h.crizatnjxb1u",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.p8t7aycwnj6",
+      "title": "Read Public data",
+      "level": 2,
+      "url": "/direct-terminal-human-interaction-with-the-serial-wombat-18ab-chip/#h.p8t7aycwnj6",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.a9tmtgj03vd9",
+      "title": "Set Pin Mode",
+      "level": 2,
+      "url": "/direct-terminal-human-interaction-with-the-serial-wombat-18ab-chip/#h.a9tmtgj03vd9",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.uagtpxp2zise",
+      "title": "Reset",
+      "level": 2,
+      "url": "/direct-terminal-human-interaction-with-the-serial-wombat-18ab-chip/#h.uagtpxp2zise",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.gz8kisr3ku8r",
+      "title": "Version",
+      "level": 2,
+      "url": "/direct-terminal-human-interaction-with-the-serial-wombat-18ab-chip/#h.gz8kisr3ku8r",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.a0fwshltihvq",
+      "title": "Sleep Mode",
+      "level": 1,
+      "url": "/sleep-mode/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.jlllq1f7heas",
+      "title": "Unique Identifier",
+      "level": 1,
+      "url": "/unique-identifier/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ega0wfov8hsc",
+      "title": "Serial Wombat 18AB Temperature Sensor",
+      "level": 1,
+      "url": "/serial-wombat-18ab-temperature-sensor/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.3bgl3jyscgyx",
+      "title": "Serial Wombat 18AB  and 8B User RAM Buffer",
+      "level": 1,
+      "url": "/serial-wombat-18ab-and-8b-user-ram-buffer/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.feys9d1yu2f4",
+      "title": "Serial Wombat 18AB and 8B User RAM Buffer Queues",
+      "level": 1,
+      "url": "/serial-wombat-18ab-and-8b-user-ram-buffer-queues/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.vbtll61a454b",
+      "title": "Serial Wombat 8B and 18AB Firmware Structure",
+      "level": 1,
+      "url": "/serial-wombat-8b-and-18ab-firmware-structure/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.ozais9dssu2j",
+      "title": "Executive Structure",
+      "level": 2,
+      "url": "/serial-wombat-8b-and-18ab-firmware-structure/#h.ozais9dssu2j",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.3slvewydkafn",
+      "title": "Pin State Machines",
+      "level": 2,
+      "url": "/serial-wombat-8b-and-18ab-firmware-structure/#h.3slvewydkafn",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.ed1jj4a7syh6",
+      "title": "Serial Wombat 18AB Throughput Management",
+      "level": 1,
+      "url": "/serial-wombat-18ab-throughput-management/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.tw44shdfugcv",
+      "title": "Firmware Updates (Bootloader)",
+      "level": 1,
+      "url": "/firmware-updates-bootloader/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.n8nf82lwd13l",
+      "title": "Serial Wombat Panel Application",
+      "level": 1,
+      "url": "/serial-wombat-panel-application/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.bu6l8jp4tthm",
+      "title": "Protocol Analyzer",
+      "level": 1,
+      "url": "/protocol-analyzer/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.cr1jvsmivdab",
+      "title": "Troubleshooting",
+      "level": 1,
+      "url": "/troubleshooting/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.uxjgbha52vyd",
+      "title": "Step 1:  Check the basics",
+      "level": 2,
+      "url": "/troubleshooting/#h.uxjgbha52vyd",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.azuvcdbtwnv8",
+      "title": "Step 2:  Check the YouTube video and comments",
+      "level": 2,
+      "url": "/troubleshooting/#h.azuvcdbtwnv8",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.pus8wrmq7vtl",
+      "title": "Additional Resources:",
+      "level": 1,
+      "url": "/resources/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.gk89syjh0b0c",
+      "title": "YouTube",
+      "level": 2,
+      "url": "/resources/#h.gk89syjh0b0c",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.20q6gr1lulow",
+      "title": "Arduino Library",
+      "level": 2,
+      "url": "/resources/#h.20q6gr1lulow",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.95nrvylw51yt",
+      "title": "Serial Wombat 18AB firmware",
+      "level": 2,
+      "url": "/resources/#h.95nrvylw51yt",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.osydo3b7xhpj",
+      "title": "Support and Technical Assistance",
+      "level": 1,
+      "url": "/support-and-technical-assistance/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.3tb73veee6w",
+      "title": "Document Revision History",
+      "level": 1,
+      "url": "/document-revision-history/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.at6d1l49pi93",
+      "title": "Firmware Revision History",
+      "level": 1,
+      "url": "/firmware-revision-history/",
+      "kind": "Page"
+    }
+  ]
+}

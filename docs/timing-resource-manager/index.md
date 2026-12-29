@@ -1,0 +1,13 @@
+---
+title: Timing Resource Manager
+---
+
+<div class="guide">
+<h1 id="h.ifw9wayykskg">Timing Resource Manager</h1>
+<p class="sw left">The Serial Wombat 18AB chip is based on the PIC24FJ256GA702 microcontroller.  This microcontroller has a limited number of internal resources which are useful for time related embedded systems functions such as PWM generation, pulse output, pulse input, and other similar tasks.  There are 3 resources which are good for input or output, 3 which are good only for output, and 3 which are good only for input.</p>
+<p class="sw left">The Serial Wombat Firmware implements a “Timing Resource Manager”.  This is firmware code that keeps track of which resources are being used, and which are free.   When a pin mode (such as servo or pwm) wishes to use a hardware timing resource, a resource is requested from the Timing Resource Manager.  If an appropriate resource is available, it is allocated to that pin for use.  If no resource is available, the pin mode either fails to operate, or operation is degraded to using DMA based input / output, which samples at 57,600 Hz (17 uS resolution).  Behavior for each pin mode is documented.</p>
+<p class="sw left">Some pin modes, such as Servo, request a resource, use it briefly, then release it.  This is possible because typical servo output consists of a 500uS to 2500uS pulse which occurs about every 20mS.  The precision of the pulse is important.  The delay in between pulses typically is not.  Therefore, the Servo pin mode can request a resource when it needs to generate a pulse, then release it when the pulse is complete.  8 pins can share the same resource if a 2500uS pulse is being generated on each.  </p>
+<p class="sw left">Other pin modes, such as PWM, High Frequency Servo,  and VGA output claim and hold a resource without releasing it unless told to by the host.</p>
+<p class="sw left">Users should call begin() (or attach() for servos) in an order which corresponds to the timing accuracy needed by that pin.  For instance, a PWM driving a motor or generating an audible tone may require a high precision in duty cycle and/or frequency, and should be initialized first to ensure they get access to hardware timing resources.  A PWM used to brighten or dim an LED as part of a user interface would have low precision requirements, and should be initialized later.   SImilarly, servos in an aircraft which control flight surfaces would have high precision requirements.  Servos which control accessories such as landing gear or bomb drop would have low precision requirements.</p>
+<p class="sw left">Hardware based timing typically requires less CPU time on the Serial Wombat chip than DMA based timing.</p>
+</div>
