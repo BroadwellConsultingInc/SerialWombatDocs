@@ -3,7 +3,7 @@
   "entries": [
     {
       "id": "h.irb5824ms03i",
-      "title": "Serial Wombat®  8B, 8C and 18AB Chip User Guide",
+      "title": "Serial Wombat®  4B, 8B, 8C and 18AB Chip User Guide",
       "level": 0,
       "url": "/",
       "kind": "Page"
@@ -31,6 +31,41 @@
     },
     {
       "id": "h.w2rndkl7kkj1",
+      "title": "Serial Wombat API",
+      "level": 1,
+      "url": "/serial-wombat-api/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.apep133kziv8",
+      "title": "Serial Wombat Best Practices",
+      "level": 1,
+      "url": "/serial-wombat-best-practices/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.6dew6zbtfiih",
+      "title": "System Architecture Best Practices",
+      "level": 2,
+      "url": "/serial-wombat-best-practices/#h.6dew6zbtfiih",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.76kh8g2ekdmo",
+      "title": "Programming Best Practices",
+      "level": 2,
+      "url": "/serial-wombat-best-practices/#h.76kh8g2ekdmo",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.gajsvobowvc4",
+      "title": "Hardware Best Practices",
+      "level": 2,
+      "url": "/serial-wombat-best-practices/#h.gajsvobowvc4",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.z8c22cq4c9ll",
       "title": "Serial Wombat Versioning",
       "level": 1,
       "url": "/serial-wombat-versioning/",
@@ -888,13 +923,6 @@
       "title": "Serial Wombat 18AB Throughput Management",
       "level": 1,
       "url": "/serial-wombat-18ab-throughput-management/",
-      "kind": "Page"
-    },
-    {
-      "id": "h.tw44shdfugcv",
-      "title": "Firmware Updates (Bootloader)",
-      "level": 1,
-      "url": "/firmware-updates-bootloader/",
       "kind": "Page"
     },
     {

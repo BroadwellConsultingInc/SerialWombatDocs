@@ -92,12 +92,16 @@ def render(blocks,cell=False):
     global page
     out=[]
     active=None
+    nested=[]
     def emit(v):
         (out if cell else pages[page]).append(v)
     for block in blocks:
         p=block.get('paragraph',{})
         bullet=p.get('bullet')
         lid=bullet['listId'] if bullet else None
+        depth=bullet.get('nestingLevel',0) if bullet else 0
+        while nested and (active!=lid or len(nested)>depth):
+            emit(f'</{nested.pop()}></li>')
         if active and active!=lid:
             emit(f'</{tag}>')
             active=None
@@ -142,7 +146,18 @@ def render(blocks,cell=False):
                 level=1
             emit(f'<h{level} id="{title["id"]}">{value}</h{level}>')
         elif bullet:
-            check(not bullet.get('nestingLevel'), 'Review nested list')
+            if depth:
+                check(active==lid and depth<=len(nested)+1, 'Missing parent list item')
+                if depth>len(nested):
+                    target=out if cell else pages[page]
+                    check(target[-1].endswith('</li>'), 'No parent list item')
+                    target[-1]=target[-1][:-5]
+                    fmt=tab['lists'][lid]['listProperties']['nestingLevels'][depth]
+                    nested.append('ol' if fmt.get('glyphType')=='DECIMAL' else 'ul')
+                    emit('<'+nested[-1]+'>')
+                emit('<li>'+value+'</li>')
+                stats['list_items']+=1
+                continue
             fmt=tab['lists'][lid]['listProperties']['nestingLevels'][0]
             tag='ol' if fmt.get('glyphType')=='DECIMAL' else 'ul'
             numbering[lid]=numbering.get(lid,fmt.get('startNumber',1)-1)+1
@@ -154,6 +169,8 @@ def render(blocks,cell=False):
         elif value.strip():
             align={'CENTER':'center','END':'right'}.get(style.get('alignment'),'left')
             emit(f'<p class="sw {align}">{value}</p>')
+    while nested:
+        emit(f'</{nested.pop()}></li>')
     if active:
         emit(f'</{tag}>')
     return ''.join(out)

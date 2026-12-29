@@ -36,6 +36,7 @@ for item in entries:
 (site/"llms-full.txt").write_text("\n\n".join(full)+"\n", encoding="utf8")
 (site/"robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: "+base+"sitemap.xml\n", encoding="utf8")
 aliases = {
+    "firmware-updates-bootloader": "serial-wombat-sw18ab-firmware-update-procedure/",
     "chips": "serial-wombat-chip-models/",
     "modes": "pin-modes/",
     "firmware": "serial-wombat-sw8b-firmware-update-procedure/#h.a16webvi35me",
@@ -51,3 +52,4 @@ for old, new in aliases.items():
         f'<link rel="canonical" href="{escape(base+new)}">'
         f'<title>{escape(item["title"])}</title><a href="{dest}">{escape(item["title"])}</a>',
         encoding="utf8")
+
