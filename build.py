@@ -11,7 +11,7 @@ from mkdocs.config import load_config
 from mkdocs.commands.build import build
 
 base = (os.environ.get("SITE_URL") or "https://docs.serialwombat.com").rstrip("/") + "/"
-if urlsplit(base).scheme != "https" or not urlsplit(base).netloc:
+if urlsplit(base).scheme not in ("http", "https") or not urlsplit(base).netloc:
     raise ValueError("Invalid Pages URL")
 build(load_config(site_url=base, strict=True))
 subprocess.run([sys.executable, "tools/verify.py"], check=True)
