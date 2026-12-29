@@ -1,0 +1,41 @@
+site_name: Serial Wombat Docs
+site_url: https://docs.serialwombat.com/
+site_description: Choose a Serial Wombat chip, match pin modes to firmware, and connect to Arduino over I2C.
+copyright: Serial Wombat® is a registered trademark of Broadwell Consulting Inc.
+theme:
+  name: material
+  font: false
+  icon:
+    logo: material/chip
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    primary: custom
+    accent: teal
+extra_css: [style.css]
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+  - pymdownx.highlight
+nav:
+  - Overview: index.md
+  - Getting started:
+    - Compare chips: chips.md
+    - Arduino and I2C: arduino.md
+    - Troubleshooting: troubleshooting.md
+  - Firmware:
+    - Choose an SW8B image: firmware.md
+    - Pin mode compatibility: modes.md
+  - Applications:
+    - Analog input: analog-input.md
+    - Debounced input: debounced-input.md
+    - Servo control: servo.md
+    - Public data: public-data.md
+  - Reference:
+    - Guides and libraries: resources.md
+    - Arduino API: https://broadwellconsultinginc.github.io/SerialWombatArdLib/

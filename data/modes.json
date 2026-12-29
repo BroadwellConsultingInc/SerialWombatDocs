@@ -1,0 +1,477 @@
+[
+  {
+    "name": "Analog Input",
+    "api": [
+      [
+        "SerialWombatAnalogInput",
+        "class_serial_wombat_analog_input.html"
+      ],
+      [
+        "SerialWombatAnalogInput_18AB",
+        "class_serial_wombat_analog_input__18_a_b.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Blink",
+    "api": [
+      [
+        "SerialWombatBlink",
+        "class_serial_wombat_blink.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Capacitive Touch",
+    "api": [
+      [
+        "SerialWombat18CapTouch",
+        "class_serial_wombat18_cap_touch.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Character LCD",
+    "api": [
+      [
+        "SerialWombatLiquidCrystal",
+        "class_serial_wombat_liquid_crystal.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Charlieplex",
+    "api": [
+      [
+        "SerialWombatCharlieplex",
+        "class_serial_wombat_charlieplex.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Counter",
+    "api": [],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Debounced Input",
+    "api": [
+      [
+        "SerialWombatDebouncedInput",
+        "class_serial_wombat_debounced_input.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Digital I/O",
+    "api": [
+      [
+        "SerialWombatChip",
+        "class_serial_wombat_chip.html"
+      ],
+      [
+        "SerialWombatDigitalInput_18AB",
+        "class_serial_wombat_digital_input__18_a_b.html"
+      ],
+      [
+        "SerialWombatDigitalOutput_18AB",
+        "class_serial_wombat_digital_output__18_a_b.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Frame Timer",
+    "api": [
+      [
+        "SerialWombatChip",
+        "class_serial_wombat_chip.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Frequency Output",
+    "api": [
+      [
+        "SerialWombatFrequencyOutput",
+        "class_serial_wombat_frequency_output.html"
+      ],
+      [
+        "SerialWombatFrequencyOutput_18AB",
+        "class_serial_wombat_frequency_output__18_a_b.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "H Bridge",
+    "api": [
+      [
+        "SerialWombatHBridge",
+        "class_serial_wombat_h_bridge.html"
+      ],
+      [
+        "SerialWombatHBridge_18AB",
+        "class_serial_wombat_h_bridge__18_a_b.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Hardware UART",
+    "api": [
+      [
+        "SerialWombatUART",
+        "class_serial_wombat_u_a_r_t.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Hardware UART 2",
+    "api": [
+      [
+        "SerialWombatUART",
+        "class_serial_wombat_u_a_r_t.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "High Frequency Servo",
+    "api": [
+      [
+        "SerialWombatHighFrequencyServo",
+        "class_serial_wombat_high_frequency_servo.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "High Speed Clock",
+    "api": [
+      [
+        "SerialWombatHSClock",
+        "class_serial_wombat_h_s_clock.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "High Speed Counter",
+    "api": [
+      [
+        "SerialWombatHSCounter",
+        "class_serial_wombat_h_s_counter.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "I2C Controller",
+    "api": [
+      [
+        "SerialWombatChip",
+        "class_serial_wombat_chip.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Input Processor",
+    "api": [
+      [
+        "SerialWombatProcessedInputPin",
+        "class_serial_wombat_processed_input_pin.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "IR Receive",
+    "api": [
+      [
+        "SerialWombatIRRx",
+        "class_serial_wombat_i_r_rx.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "IR Transmit",
+    "api": [
+      [
+        "SerialWombatIRTx",
+        "class_serial_wombat_i_r_tx.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Matrix Keypad",
+    "api": [
+      [
+        "SerialWombatMatrixKeypad",
+        "class_serial_wombat_matrix_keypad.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "MAX7219 Matrix",
+    "api": [
+      [
+        "SerialWombatChip",
+        "class_serial_wombat_chip.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Protected Output",
+    "api": [
+      [
+        "SerialWombatProtectedOutput",
+        "class_serial_wombat_protected_output.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "—"
+  },
+  {
+    "name": "PS/2 Keyboard",
+    "api": [
+      [
+        "SerialWombatPS2Keyboard",
+        "class_serial_wombat_p_s2_keyboard.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Pulse On Change",
+    "api": [
+      [
+        "SerialWombatPulseOnChange",
+        "class_serial_wombat_pulse_on_change.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Pulse Timer",
+    "api": [
+      [
+        "SerialWombatPulseTimer",
+        "class_serial_wombat_pulse_timer.html"
+      ],
+      [
+        "SerialWombatPulseTimer_18AB",
+        "class_serial_wombat_pulse_timer__18_a_b.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "PWM Output",
+    "api": [
+      [
+        "SerialWombatPWM",
+        "class_serial_wombat_p_w_m.html"
+      ],
+      [
+        "SerialWombatPWM_4AB",
+        "class_serial_wombat_p_w_m__4_a_b.html"
+      ],
+      [
+        "SerialWombatPWM_18AB",
+        "class_serial_wombat_p_w_m__18_a_b.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Quadrature Encoder",
+    "api": [
+      [
+        "SerialWombatQuadEnc",
+        "class_serial_wombat_quad_enc.html"
+      ],
+      [
+        "SerialWombatQuadEnc_18AB",
+        "class_serial_wombat_quad_enc__18_a_b.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Queued Pulse Output",
+    "api": [
+      [
+        "SerialWombatQueuedPulseOutput",
+        "class_serial_wombat_queued_pulse_output.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Random Blink",
+    "api": [
+      [
+        "SerialWombatRandomBlink",
+        "class_serial_wombat_random_blink.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Resistance Input",
+    "api": [
+      [
+        "SerialWombatResistanceInput",
+        "class_serial_wombat_resistance_input.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Servo Output",
+    "api": [
+      [
+        "SerialWombatServo",
+        "class_serial_wombat_servo.html"
+      ],
+      [
+        "SerialWombatServo_18AB",
+        "class_serial_wombat_servo__18_a_b.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Software UART",
+    "api": [
+      [
+        "SerialWombatSWUART",
+        "class_serial_wombat_s_w_u_a_r_t.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "SPI",
+    "api": [
+      [
+        "SerialWombatSPI",
+        "class_serial_wombat_s_p_i.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Throughput Consumer",
+    "api": [
+      [
+        "SerialWombatThroughputConsumer",
+        "class_serial_wombat_throughput_consumer.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "TM1637 Display",
+    "api": [
+      [
+        "SerialWombatTM1637",
+        "class_serial_wombat_t_m1637.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "Ultrasonic Distance",
+    "api": [
+      [
+        "SerialWombatUltrasonicDistanceSensor",
+        "class_serial_wombat_ultrasonic_distance_sensor.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  },
+  {
+    "name": "VGA Output",
+    "api": [
+      [
+        "SerialWombat18ABVGA",
+        "class_serial_wombat18_a_b_v_g_a.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "—"
+  },
+  {
+    "name": "Watchdog",
+    "api": [
+      [
+        "SerialWombatWatchdog",
+        "class_serial_wombat_watchdog.html"
+      ]
+    ],
+    "sw4b": "Yes",
+    "sw8c": "—"
+  },
+  {
+    "name": "WS2812 LED Driver",
+    "api": [
+      [
+        "SerialWombatWS2812",
+        "class_serial_wombat_w_s2812.html"
+      ]
+    ],
+    "sw4b": "—",
+    "sw8c": "Yes"
+  }
+]

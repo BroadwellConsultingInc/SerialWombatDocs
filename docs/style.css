@@ -1,0 +1,9 @@
+:root{--md-primary-fg-color:#103746;--md-typeset-a-color:#006e68;--md-accent-fg-color:#00796b;--md-text-font:system-ui}
+.md-typeset h1,.md-typeset h2{color:#103746;font-weight:700;letter-spacing:-.025em}
+.md-typeset .grid.cards>ul>li{border-radius:.45rem;border-top:3px solid #138277;background:#f5faf9;padding:1rem}
+.md-typeset .grid.cards strong{font-size:1rem}
+.md-typeset table:not([class]) th{background:#e6f3f0;color:#103746}
+.md-typeset table:not([class]) td{overflow-wrap:anywhere}
+.md-typeset .md-button{border-radius:.3rem}
+.md-typeset code{overflow-wrap:anywhere}
+.md-header{border-bottom:3px solid #55d1b5}

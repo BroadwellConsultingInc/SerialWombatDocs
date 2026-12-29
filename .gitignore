@@ -1,0 +1,8 @@
+site/
+.venv/
+__pycache__/
+docs/firmware.md
+docs/modes.md
+docs/compatibility.json
+docs/llms*.txt
+docs/robots.txt
