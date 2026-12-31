@@ -28,4 +28,9 @@ title: Scaled Output Pin Modes
 <p class="sw left">Robot Arm Construction:  <a href="https://youtu.be/MgNipyS8inQ">https://youtu.be/MgNipyS8inQ</a></p>
 <p class="sw left">Robot Arm Numerical Conventions: <a href="https://youtu.be/YH8_pjeF5FU">https://youtu.be/YH8_pjeF5FU</a></p>
 <p class="sw left">Range Limiting with the Output Scaling function: <a href="https://youtu.be/eskf7dI-IXs">https://youtu.be/eskf7dI-IXs</a></p>
+<p class="sw left">Motor PID: <a href="https://youtu.be/kza-nPOlxgQ"><u>https://youtu.be/kza-nPOlxgQ</u></a></p>
+<p class="sw left">Servo Widget: <a href="https://youtu.be/sITrMzIiWAk"><u>https://youtu.be/sITrMzIiWAk</u></a></p>
+<p class="sw left">Thermostat: <a href="https://youtu.be/4SA_CkNewvg"><u>https://youtu.be/4SA_CkNewvg</u></a></p>
+<p class="sw left">Rate Limiting: <a href="https://youtu.be/jL2x7Zhpk4A"><u>https://youtu.be/jL2x7Zhpk4A</u></a></p>
+<p class="sw left">Servo Current Feedback: <a href="https://youtu.be/Z2G-dcsNELE"><u>https://youtu.be/Z2G-dcsNELE</u></a></p>
 </div>

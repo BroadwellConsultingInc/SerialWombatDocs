@@ -22,6 +22,12 @@ title: Serial Wombat Best Practices
 <li>The Serial Wombat 8B, 8C and 18AB chips have the ability to replay stored configuration commands at powerup.  This can be configured easily using the Serial Wombat Panel application.  Use this functionality to ensure your Serial Wombat chip’s outputs are in a known safe state at powerup.  This is useful for platforms that take a long time to boot such as a Raspberry Pi, or for cases where a power or other glitch can cause an  unexpected reset.</li>
 <li>Serial Wombat chips use an internal oscillator that can vary from chip to chip.  For applications where increased absolute timing accuracy is desirable use the Oscillator Tuning function to tune the internal oscillator based on the host’s more accurate crystal based timing.</li>
 <li>The Serial Wombat Scaled Output block timeout function can drive an output to a specified value if a watchdog timer expires without being reset by the host.  This can be useful for driving outputs to safe states if the host or I2C bus becomes unresponsive.</li>
+<li>Include a way to monitor in real time for incorrect Serial Wombat Chip configuration.  Methods for doing this include:
+<ul>
+<li>Inclusion of a method to access the I2C bus with a logic analyzer.  The Serial Wombat Protocol Analyzer will annotate error packets and their error codes</li>
+<li>Use of the <a href="https://broadwellconsultinginc.github.io/SerialWombatArdLib/class_serial_wombat_chip.html#ac9657776e3da2c820ea90adc80eb025d"><u>SerialWombatChip.registerErrorHandler</u></a> method to register an error handler.  A default handler is available that outputs error messages to Serial , but other handlers are available as well.  </li>
+<li>Use of the <a href="https://broadwellconsultinginc.github.io/SerialWombatArdLib/class_serial_wombat_blink.html"><u>blink </u></a>or <a href="https://broadwellconsultinginc.github.io/SerialWombatArdLib/class_serial_wombat_pulse_on_change.html"><u>pulseOnChange</u></a> pin modes to make a Serial Wombat Pin change when a protocol error occurs by linking it to the SW_DATA_SOURCE_ERRORS  enumeration public data source.</li>
+</ul></li>
 </ul>
 <h2 id="h.76kh8g2ekdmo">Programming Best Practices</h2>
 <ul>

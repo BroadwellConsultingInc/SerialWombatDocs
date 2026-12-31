@@ -62,7 +62,14 @@ def inline(i):
         stats['placements']+=1
         alt = esc(obj.get('description') or obj.get('title') or '')
         src = posixpath.relpath('/assets/'+images[j][0],page)
-        return f'<img loading="lazy" width="{round(w*4/3)}" alt="{alt}" src="{src}">'
+        value = f'<img loading="lazy" width="{round(w*4/3)}" alt="{alt}" src="{src}">'
+        ref = i['inlineObjectElement'].get('textStyle',{}).get('link')
+        if ref:
+            dest = ref.get('url','')
+            check(urlsplit(dest).scheme in ('http','https'),ref)
+            stats['image_links']+=1
+            value=f'<a href="{esc(dest)}">{value}</a>'
+        return value
     run = i['textRun']
     s = run.get('textStyle',{})
     value = esc(run['content'].rstrip('\n')).replace('\u000b','<br>')
@@ -76,6 +83,8 @@ def inline(i):
         value=f'<{tag}>{value}</{tag}>'
     if s.get('weightedFontFamily',{}).get('fontFamily') in ('Roboto Mono','Courier New'):
         value='<code>'+value+'</code>'
+    if s.get('fontSize',{}).get('magnitude')==20 and run['content'].strip()=='Serial Wombat Board Variants':
+        value=f'<span id="board-variants" style="font-size:20pt">{value}</span>'
     ref = s.get('link')
     if ref:
         if 'heading' in ref:

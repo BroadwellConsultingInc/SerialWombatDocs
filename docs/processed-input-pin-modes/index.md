@@ -23,4 +23,6 @@ title: Processed Input Pin Modes
 <li>Placement of the value into the pin&#x27;s 16-bit public data buffer for access by the host or other pin modes that react to a pin&#x27;s public data buffer.</li>
 </ol>
 <p class="sw left">To use this class first configure the pin to its mode using the normal begin() call for that pin mode. Then call any configuration commands ( writeInverted, writeTransformLinearMXB, etc) then call writeProcessedInputEnable(true) to enable processing.</p>
+<p class="sw left">The following video shows using the processed input functionality to implement time integration of joysticks:</p>
+<p class="sw left"><a href="https://youtu.be/t8AbpdBmESs"><u>https://youtu.be/t8AbpdBmESs</u></a></p>
 </div>

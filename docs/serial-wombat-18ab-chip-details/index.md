@@ -4,7 +4,7 @@ title: Serial Wombat 18AB Chip Details
 
 <div class="guide">
 <h1 id="h.jctwng9dpqt">Serial Wombat 18AB Chip Details</h1>
-<p class="sw left">The Serial Wombat 18AB chip is custom firmware running on the Microchip PIC24FJ256GA702 microcontroller.  The capabilities of this microcontroller determine the capabilities and limitations of the Serial Wombat project.</p>
+<p class="sw left">The Serial Wombat 18AB chip is custom firmware running on the Microchip PIC24FJ256GA702 microcontroller.  The capabilities of this microcontroller determine the capabilities and limitations of the Serial Wombat project 18AB firmware.  For users interested in how the Serial Wombat 18AB firmware works internally a tutorial video is available: <a href="https://youtu.be/Js1UVP7XXWU"><u>https://youtu.be/Js1UVP7XXWU</u></a> .</p>
 <p class="sw center"><img loading="lazy" width="154" alt="" src="../assets/df5143525a323bffd705764b.png"></p>
 <p class="sw left">Shown above is the pinout of the Serial Wombat 18AB chip.  Pins marked in Green are capable of Analog input functions in addition to digital functions.  Pins marked in brown can tolerate 5 volt digital inputs (input voltage to other pins should not exceed the chip supply voltage, typically 3.3V).  Pins with circles are capable of enhanced digital functions.</p>
 <p class="sw left">The ADDR pin is used to set the I2C address or select UART operation:</p>

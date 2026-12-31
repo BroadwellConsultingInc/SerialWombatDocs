@@ -36,6 +36,8 @@ for item in entries:
 (site/"llms-full.txt").write_text("\n\n".join(full)+"\n", encoding="utf8")
 (site/"robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: "+base+"sitemap.xml\n", encoding="utf8")
 aliases = {
+    "sw18ab-xiao-board-pcb0023": "sample-projects/#h.hbo1kg4jpo4o",
+    "sw8b-board-variants": "sample-projects/#h.51qomb3s6nld",
     "firmware-updates-bootloader": "serial-wombat-sw18ab-firmware-update-procedure/",
     "chips": "serial-wombat-chip-models/",
     "modes": "pin-modes/",

@@ -27,9 +27,7 @@ nav:
 - csharp-library/index.md
 - sw18ab-circuit-construction/index.md
 - serial-wombat-18ab-pcb-board/index.md
-- sw18ab-xiao-board-pcb0023/index.md
 - serial-wombat-sw18ab-firmware-update-procedure/index.md
-- sw8b-board-variants/index.md
 - serial-wombat-sw8b-firmware-update-procedure/index.md
 - Pin Modes:
   - pin-modes/index.md
@@ -87,6 +85,8 @@ nav:
 - serial-wombat-8b-and-18ab-firmware-structure/index.md
 - serial-wombat-18ab-throughput-management/index.md
 - serial-wombat-panel-application/index.md
+- serial-wombat-widgets/index.md
+- sample-projects/index.md
 - protocol-analyzer/index.md
 - troubleshooting/index.md
 - resources/index.md

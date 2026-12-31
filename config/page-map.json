@@ -219,13 +219,6 @@
       "kind": "Anchor"
     },
     {
-      "id": "h.aabyuvldgk4l",
-      "title": "SW18AB Xiao Board PCB0023",
-      "level": 1,
-      "url": "/sw18ab-xiao-board-pcb0023/",
-      "kind": "Page"
-    },
-    {
       "id": "h.j7lio058aawd",
       "title": "Serial Wombat SW18AB Firmware Update procedure",
       "level": 1,
@@ -251,20 +244,6 @@
       "title": "Steps to update the Serial Wombat 18AB firmware over I2C with CircuitPython:",
       "level": 2,
       "url": "/serial-wombat-sw18ab-firmware-update-procedure/#h.hwlrpbanawu5",
-      "kind": "Anchor"
-    },
-    {
-      "id": "h.wxxlqytdoez2",
-      "title": "SW8B Board Variants",
-      "level": 1,
-      "url": "/sw8b-board-variants/",
-      "kind": "Page"
-    },
-    {
-      "id": "h.ljcetma2vjoc",
-      "title": "PCB0029 (P29)",
-      "level": 2,
-      "url": "/sw8b-board-variants/#h.ljcetma2vjoc",
       "kind": "Anchor"
     },
     {
@@ -931,6 +910,244 @@
       "level": 1,
       "url": "/serial-wombat-panel-application/",
       "kind": "Page"
+    },
+    {
+      "id": "h.47zpjbka4np4",
+      "title": "Serial Wombat Widgets",
+      "level": 1,
+      "url": "/serial-wombat-widgets/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.t1g8fwmkjbn5",
+      "title": "Recipe:  Motion Triggered Servo",
+      "level": 2,
+      "url": "/serial-wombat-widgets/#h.t1g8fwmkjbn5",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.mn3t0unms8w",
+      "title": "Recipe: Temperature Sensor to Digital display with TMP36GZ and TM1637",
+      "level": 2,
+      "url": "/serial-wombat-widgets/#h.mn3t0unms8w",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.1pzq88icoltj",
+      "title": "Recipe: Build your own servo from a TT Motor and AS5600",
+      "level": 2,
+      "url": "/serial-wombat-widgets/#h.1pzq88icoltj",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.z3fi8y7rjge4",
+      "title": "Sample Projects",
+      "level": 1,
+      "url": "/sample-projects/",
+      "kind": "Page"
+    },
+    {
+      "id": "h.6osb2cj0j6uf",
+      "title": "Model Elevator Controller with on chip feedback from HC-04",
+      "level": 2,
+      "url": "/sample-projects/#h.6osb2cj0j6uf",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.ybpxmxd6rck7",
+      "title": "Building an analog dashboard for Elegoo 3d Printers",
+      "level": 2,
+      "url": "/sample-projects/#h.ybpxmxd6rck7",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.v1k7jbu13wge",
+      "title": "Controlling a 6DOF robot arm with Serial Wombat Yellow and a Cheap Yellow Display",
+      "level": 2,
+      "url": "/sample-projects/#h.v1k7jbu13wge",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.nd8etcq0yc4a",
+      "title": "Project with Cheap Yellow Display",
+      "level": 2,
+      "url": "/sample-projects/#h.nd8etcq0yc4a",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.qni43umx8zf0",
+      "title": "Playing MIDI files from MicroPython on Serial Wombat BUZZ",
+      "level": 2,
+      "url": "/sample-projects/#h.qni43umx8zf0",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.ufwb9c7n5xsj",
+      "title": "Mecanum Robot Control with Serial Wombat BRIDGE board",
+      "level": 2,
+      "url": "/sample-projects/#h.ufwb9c7n5xsj",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.9ge724nk0q7d",
+      "title": "Reading a FlySky FS-IA6B RC receiver on Arduino over I2C with Serial Wombat Backpack",
+      "level": 2,
+      "url": "/sample-projects/#h.9ge724nk0q7d",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.95qd2uuswax4",
+      "title": "Simulating a railroad gate bounce using Servo Interpolation on the Serial Wombat 18AB",
+      "level": 2,
+      "url": "/sample-projects/#h.95qd2uuswax4",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.o4ozqnse885n",
+      "title": "Driving a Motorcycle Speedometer and Tachometer from the Serial Wombat 18AB",
+      "level": 2,
+      "url": "/sample-projects/#h.o4ozqnse885n",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.bzgxvyhya5dv",
+      "title": "Rotary Encoder based User Interfaces on the Serial Wombat 18AB with SH1106 OLED",
+      "level": 2,
+      "url": "/sample-projects/#h.bzgxvyhya5dv",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.9hq6yjszuius",
+      "title": "Controlling a DF Robot Player over I2C",
+      "level": 2,
+      "url": "/sample-projects/#h.9hq6yjszuius",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.846ii07hq60y",
+      "title": "CPU Load 8x Analog Meter on Windows with C# and Serial Wombat 18AB Chip",
+      "level": 2,
+      "url": "/sample-projects/#h.846ii07hq60y",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.yjkiqhsx3nog",
+      "title": "Kickstarter Dashboard with TM1637 Displays and Serial Wombat 18AB",
+      "level": 2,
+      "url": "/sample-projects/#h.yjkiqhsx3nog",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.kg34i9gebkku",
+      "title": "Liquid Level Detection using Serial Wombat 18AB Cap touch",
+      "level": 2,
+      "url": "/sample-projects/#h.kg34i9gebkku",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.pdoac1qrqfwv",
+      "title": "DIY More 6 DOF Robot Arm:",
+      "level": 2,
+      "url": "/sample-projects/#h.pdoac1qrqfwv",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.tgoavkzj95u",
+      "title": "Measuring Slinky Length with Serial Wombat 18AB Cap Touch",
+      "level": 2,
+      "url": "/sample-projects/#h.tgoavkzj95u",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.hbo1kg4jpo4o",
+      "title": "Serial Wombat 18AB PCB0023 Xiao Expansion",
+      "level": 2,
+      "url": "/sample-projects/#h.hbo1kg4jpo4o",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.51qomb3s6nld",
+      "title": "Serial Wombat 8B PCB0029",
+      "level": 2,
+      "url": "/sample-projects/#h.51qomb3s6nld",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.y9bzqnkhttjl",
+      "title": "Serial Wombat 8B BRIDGE PCB0030 I2C Smart H Bridge Board",
+      "level": 2,
+      "url": "/sample-projects/#h.y9bzqnkhttjl",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.96xzeohckcxc",
+      "title": "Serial Wombat 8B GRIP PCB0031 Servo controller with  Feedback",
+      "level": 2,
+      "url": "/sample-projects/#h.96xzeohckcxc",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.5939kp6wq3xc",
+      "title": "Serial Wombat 8B VELOCITY PCB0034 presoldered with Terminal Blocks",
+      "level": 2,
+      "url": "/sample-projects/#h.5939kp6wq3xc",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.g0thy33xw51x",
+      "title": "Serial Wombat 8B CRAZY8 PCB0035 64 pin smart I/O expander",
+      "level": 2,
+      "url": "/sample-projects/#h.g0thy33xw51x",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.lxxn0obcr7qd",
+      "title": "Serial Wombat 8B BACKPACK PCB0036 I2C Interface Board",
+      "level": 2,
+      "url": "/sample-projects/#h.lxxn0obcr7qd",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.a9nzcwxwwsv3",
+      "title": "Serial Wombat 8B Xiao PCB0037 Expansion Board for Seeed Xiao",
+      "level": 2,
+      "url": "/sample-projects/#h.a9nzcwxwwsv3",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.2r8ju8nq3sqo",
+      "title": "Serial Wombat 8B BUZZ PCB0038 tone generator",
+      "level": 2,
+      "url": "/sample-projects/#h.2r8ju8nq3sqo",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.8pvcfvp9ywmc",
+      "title": "Serial Wombat 8B REMCON PCB0041 Remote Control RX/TX",
+      "level": 2,
+      "url": "/sample-projects/#h.8pvcfvp9ywmc",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.uk6zb9dnfzde",
+      "title": "Serial Wombat 8B LSD PCB0042 Low Side Driver",
+      "level": 2,
+      "url": "/sample-projects/#h.uk6zb9dnfzde",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.p47etmbew1ku",
+      "title": "Serial Wombat 8B HSD PCB0046 High Side Driver",
+      "level": 2,
+      "url": "/sample-projects/#h.p47etmbew1ku",
+      "kind": "Anchor"
+    },
+    {
+      "id": "h.u7pgo8zfp0m",
+      "title": "Serial Wombat 8B MUX PCB0048 Mux",
+      "level": 2,
+      "url": "/sample-projects/#h.u7pgo8zfp0m",
+      "kind": "Anchor"
     },
     {
       "id": "h.bu6l8jp4tthm",

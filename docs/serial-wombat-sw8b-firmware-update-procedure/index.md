@@ -10,6 +10,8 @@ title: Serial Wombat SW8B Firmware Update procedure
 <p class="sw left">  <img loading="lazy" width="624" alt="" src="../assets/93c68c473661f5086052f286.png"></p>
 <p class="sw left">The most recent firmware builds are available at: </p>
 <p class="sw left"><a href="https://github.com/BroadwellConsultingInc/SerialWombat/tree/main/SerialWombat8B/releases/latest"><u>https://github.com/BroadwellConsultingInc/SerialWombat/tree/main/SerialWombat8B/releases/latest</u></a></p>
+<p class="sw left">It is possible to build a custom firmware image:</p>
+<p class="sw left"><a href="https://youtu.be/cxfktizCmNE"><u>https://youtu.be/cxfktizCmNE</u></a></p>
 <h2 id="h.iw2hbbvanw1x">Steps to update the Serial Wombat 8B firmware over I2C with Arduino:</h2>
 <p class="sw left"> (see the video at <a href="https://youtu.be/M_dcgEdSnF8">https://youtu.be/M_dcgEdSnF8</a>  ,starting about 7:15)</p>
 <ol start="1">

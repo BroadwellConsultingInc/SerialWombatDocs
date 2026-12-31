@@ -9,5 +9,5 @@ title: C# library
 <p class="sw left"><a href="https://github.com/BroadwellConsultingInc/SerialWombatCsharpLib"><u>https://github.com/BroadwellConsultingInc/SerialWombatCsharpLib</u></a></p>
 <p class="sw left">An introductory video is available here:</p>
 <p class="sw left"><a href="https://youtu.be/RgrjuJcJMmM"><u>https://youtu.be/RgrjuJcJMmM</u></a></p>
-<p class="sw left"><img loading="lazy" width="480" alt="" src="../assets/899a553f1298c08213a2659a.png"></p>
+<p class="sw left"><a href="https://youtu.be/RgrjuJcJMmM"><img loading="lazy" width="480" alt="" src="../assets/899a553f1298c08213a2659a.png"></a></p>
 </div>

@@ -9,7 +9,7 @@ title: Serial Wombat 8B and 18AB Firmware Structure
 <p class="sw left">The two chips have very similar firmware designs, and the pin mode .c files are common to both projects.</p>
 <p class="sw left">A video that goes over the Serial Wombat Firmware design and how to modify it is available here:</p>
 <p class="sw left"><a href="https://youtu.be/PNPlAaIrR1o"><u>https://youtu.be/PNPlAaIrR1o</u></a></p>
-<p class="sw left"><img loading="lazy" width="480" alt="" src="../assets/da310d7d1908fd7ac6316d06.png"></p>
+<p class="sw left"><a href="https://youtu.be/PNPlAaIrR1o"><img loading="lazy" width="480" alt="" src="../assets/da310d7d1908fd7ac6316d06.png"></a></p>
 <p class="sw left">You can compile the firmware yourself and program chips using a PICKIT4 or similar programming device, or you can buy preprogrammed kits from Broadwell Consulting Inc at https://www.SerialWombat.com .</p>
 <p class="sw left">The Serial Wombat binary image / Hex File is made up of two separate projects: A bootloader project and a Serial Wombat firmware project.</p>
 <h2 id="h.ozais9dssu2j">Executive Structure</h2>

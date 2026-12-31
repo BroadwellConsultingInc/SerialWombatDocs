@@ -9,5 +9,5 @@ title: Serial Wombat 18AB Temperature Sensor
 <p class="sw left">Serial Wombat Red Label chips are much more accurate around room temperature, as the internal voltage reference, current source and temperature are compared against high accuracy references during programming.  The Serial Wombat Red Label chips use a single temperature point calibration as an offset.  Users wishing to measure wide temperature ranges may still wish to do a two point calibration. </p>
 <p class="sw left">See this video for a tutorial:</p>
 <p class="sw left"><a href="https://youtu.be/Ab-H2pE9ZZk"><u>https://youtu.be/Ab-H2pE9ZZk</u></a></p>
-<p class="sw left"><img loading="lazy" width="480" alt="" src="../assets/c7c471a156520a678ca51358.png"></p>
+<p class="sw left"><a href="https://youtu.be/Ab-H2pE9ZZk"><img loading="lazy" width="480" alt="" src="../assets/c7c471a156520a678ca51358.png"></a></p>
 </div>
