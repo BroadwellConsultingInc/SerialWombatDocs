@@ -83,8 +83,6 @@ def inline(i):
         value=f'<{tag}>{value}</{tag}>'
     if s.get('weightedFontFamily',{}).get('fontFamily') in ('Roboto Mono','Courier New'):
         value='<code>'+value+'</code>'
-    if s.get('fontSize',{}).get('magnitude')==20 and run['content'].strip()=='Serial Wombat Board Variants':
-        value=f'<span id="board-variants" style="font-size:20pt">{value}</span>'
     ref = s.get('link')
     if ref:
         if 'heading' in ref:
