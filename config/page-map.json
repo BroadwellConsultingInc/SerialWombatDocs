@@ -943,218 +943,220 @@
       "id": "h.z3fi8y7rjge4",
       "title": "Sample Projects",
       "level": 1,
-      "url": "/sample-projects/",
-      "kind": "Page"
+      "url": "/projects/",
+      "kind": "Page",
+      "indexChildren": true
     },
     {
       "id": "h.6osb2cj0j6uf",
       "title": "Model Elevator Controller with on chip feedback from HC-04",
       "level": 2,
-      "url": "/sample-projects/#h.6osb2cj0j6uf",
-      "kind": "Anchor"
+      "url": "/projects/model-elevator/",
+      "kind": "Page"
     },
     {
       "id": "h.ybpxmxd6rck7",
       "title": "Building an analog dashboard for Elegoo 3d Printers",
       "level": 2,
-      "url": "/sample-projects/#h.ybpxmxd6rck7",
-      "kind": "Anchor"
+      "url": "/projects/elegoo-printer-dashboard/",
+      "kind": "Page"
     },
     {
       "id": "h.v1k7jbu13wge",
       "title": "Controlling a 6DOF robot arm with Serial Wombat Yellow and a Cheap Yellow Display",
       "level": 2,
-      "url": "/sample-projects/#h.v1k7jbu13wge",
-      "kind": "Anchor"
+      "url": "/projects/cyd-6dof-robot-arm/",
+      "kind": "Page"
     },
     {
       "id": "h.nd8etcq0yc4a",
       "title": "Project with Cheap Yellow Display",
       "level": 2,
-      "url": "/sample-projects/#h.nd8etcq0yc4a",
-      "kind": "Anchor"
+      "url": "/projects/cheap-yellow-display/",
+      "kind": "Page"
     },
     {
       "id": "h.qni43umx8zf0",
       "title": "Playing MIDI files from MicroPython on Serial Wombat BUZZ",
       "level": 2,
-      "url": "/sample-projects/#h.qni43umx8zf0",
-      "kind": "Anchor"
+      "url": "/projects/micropython-midi-buzz/",
+      "kind": "Page"
     },
     {
       "id": "h.ufwb9c7n5xsj",
       "title": "Mecanum Robot Control with Serial Wombat BRIDGE board",
       "level": 2,
-      "url": "/sample-projects/#h.ufwb9c7n5xsj",
-      "kind": "Anchor"
+      "url": "/projects/mecanum-robot-bridge/",
+      "kind": "Page"
     },
     {
       "id": "h.9ge724nk0q7d",
       "title": "Reading a FlySky FS-IA6B RC receiver on Arduino over I2C with Serial Wombat Backpack",
       "level": 2,
-      "url": "/sample-projects/#h.9ge724nk0q7d",
-      "kind": "Anchor"
+      "url": "/projects/flysky-fs-ia6b/",
+      "kind": "Page"
     },
     {
       "id": "h.95qd2uuswax4",
       "title": "Simulating a railroad gate bounce using Servo Interpolation on the Serial Wombat 18AB",
       "level": 2,
-      "url": "/sample-projects/#h.95qd2uuswax4",
-      "kind": "Anchor"
+      "url": "/projects/railroad-gate-servo/",
+      "kind": "Page"
     },
     {
       "id": "h.o4ozqnse885n",
       "title": "Driving a Motorcycle Speedometer and Tachometer from the Serial Wombat 18AB",
       "level": 2,
-      "url": "/sample-projects/#h.o4ozqnse885n",
-      "kind": "Anchor"
+      "url": "/projects/motorcycle-gauges/",
+      "kind": "Page"
     },
     {
       "id": "h.bzgxvyhya5dv",
       "title": "Rotary Encoder based User Interfaces on the Serial Wombat 18AB with SH1106 OLED",
       "level": 2,
-      "url": "/sample-projects/#h.bzgxvyhya5dv",
-      "kind": "Anchor"
+      "url": "/projects/rotary-encoder-sh1106/",
+      "kind": "Page"
     },
     {
       "id": "h.9hq6yjszuius",
       "title": "Controlling a DF Robot Player over I2C",
       "level": 2,
-      "url": "/sample-projects/#h.9hq6yjszuius",
-      "kind": "Anchor"
+      "url": "/projects/df-robot-player/",
+      "kind": "Page"
     },
     {
       "id": "h.846ii07hq60y",
       "title": "CPU Load 8x Analog Meter on Windows with C# and Serial Wombat 18AB Chip",
       "level": 2,
-      "url": "/sample-projects/#h.846ii07hq60y",
-      "kind": "Anchor"
+      "url": "/projects/windows-cpu-meter/",
+      "kind": "Page"
     },
     {
       "id": "h.yjkiqhsx3nog",
       "title": "Kickstarter Dashboard with TM1637 Displays and Serial Wombat 18AB",
       "level": 2,
-      "url": "/sample-projects/#h.yjkiqhsx3nog",
-      "kind": "Anchor"
+      "url": "/projects/kickstarter-dashboard/",
+      "kind": "Page"
     },
     {
       "id": "h.kg34i9gebkku",
       "title": "Liquid Level Detection using Serial Wombat 18AB Cap touch",
       "level": 2,
-      "url": "/sample-projects/#h.kg34i9gebkku",
-      "kind": "Anchor"
+      "url": "/projects/liquid-level/",
+      "kind": "Page"
     },
     {
       "id": "h.pdoac1qrqfwv",
       "title": "DIY More 6 DOF Robot Arm:",
       "level": 2,
-      "url": "/sample-projects/#h.pdoac1qrqfwv",
-      "kind": "Anchor"
+      "url": "/projects/diy-more-6dof-robot-arm/",
+      "kind": "Page"
     },
     {
       "id": "h.tgoavkzj95u",
       "title": "Measuring Slinky Length with Serial Wombat 18AB Cap Touch",
       "level": 2,
-      "url": "/sample-projects/#h.tgoavkzj95u",
-      "kind": "Anchor"
+      "url": "/projects/slinky-length/",
+      "kind": "Page"
     },
     {
       "id": "h.kf2jjy8ueq33",
       "title": "Serial Wombat Board Variants",
       "level": 1,
-      "url": "/serial-wombat-board-variants/",
-      "kind": "Page"
+      "url": "/boards/",
+      "kind": "Page",
+      "indexChildren": true
     },
     {
       "id": "h.hbo1kg4jpo4o",
       "title": "Serial Wombat 18AB PCB0023 Xiao Expansion",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.hbo1kg4jpo4o",
-      "kind": "Anchor"
+      "url": "/boards/pcb0023/",
+      "kind": "Page"
     },
     {
       "id": "h.51qomb3s6nld",
       "title": "Serial Wombat 8B PCB0029",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.51qomb3s6nld",
-      "kind": "Anchor"
+      "url": "/boards/pcb0029/",
+      "kind": "Page"
     },
     {
       "id": "h.y9bzqnkhttjl",
       "title": "Serial Wombat 8B BRIDGE PCB0030 I2C Smart H Bridge Board",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.y9bzqnkhttjl",
-      "kind": "Anchor"
+      "url": "/boards/pcb0030/",
+      "kind": "Page"
     },
     {
       "id": "h.96xzeohckcxc",
       "title": "Serial Wombat 8B GRIP PCB0031 Servo controller with  Feedback",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.96xzeohckcxc",
-      "kind": "Anchor"
+      "url": "/boards/pcb0031/",
+      "kind": "Page"
     },
     {
       "id": "h.5939kp6wq3xc",
       "title": "Serial Wombat 8B VELOCITY PCB0034 presoldered with Terminal Blocks",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.5939kp6wq3xc",
-      "kind": "Anchor"
+      "url": "/boards/pcb0034/",
+      "kind": "Page"
     },
     {
       "id": "h.g0thy33xw51x",
       "title": "Serial Wombat 8B CRAZY8 PCB0035 64 pin smart I/O expander",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.g0thy33xw51x",
-      "kind": "Anchor"
+      "url": "/boards/pcb0035/",
+      "kind": "Page"
     },
     {
       "id": "h.lxxn0obcr7qd",
       "title": "Serial Wombat 8B BACKPACK PCB0036 I2C Interface Board",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.lxxn0obcr7qd",
-      "kind": "Anchor"
+      "url": "/boards/pcb0036/",
+      "kind": "Page"
     },
     {
       "id": "h.a9nzcwxwwsv3",
       "title": "Serial Wombat 8B Xiao PCB0037 Expansion Board for Seeed Xiao",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.a9nzcwxwwsv3",
-      "kind": "Anchor"
+      "url": "/boards/pcb0037/",
+      "kind": "Page"
     },
     {
       "id": "h.2r8ju8nq3sqo",
       "title": "Serial Wombat 8B BUZZ PCB0038 tone generator",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.2r8ju8nq3sqo",
-      "kind": "Anchor"
+      "url": "/boards/pcb0038/",
+      "kind": "Page"
     },
     {
       "id": "h.8pvcfvp9ywmc",
       "title": "Serial Wombat 8B REMCON PCB0041 Remote Control RX/TX",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.8pvcfvp9ywmc",
-      "kind": "Anchor"
+      "url": "/boards/pcb0041/",
+      "kind": "Page"
     },
     {
       "id": "h.uk6zb9dnfzde",
       "title": "Serial Wombat 8B LSD PCB0042 Low Side Driver",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.uk6zb9dnfzde",
-      "kind": "Anchor"
+      "url": "/boards/pcb0042/",
+      "kind": "Page"
     },
     {
       "id": "h.p47etmbew1ku",
       "title": "Serial Wombat 8B HSD PCB0046 High Side Driver",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.p47etmbew1ku",
-      "kind": "Anchor"
+      "url": "/boards/pcb0046/",
+      "kind": "Page"
     },
     {
       "id": "h.u7pgo8zfp0m",
       "title": "Serial Wombat 8B MUX PCB0048 Mux",
       "level": 2,
-      "url": "/serial-wombat-board-variants/#h.u7pgo8zfp0m",
-      "kind": "Anchor"
+      "url": "/boards/pcb0048/",
+      "kind": "Page"
     },
     {
       "id": "h.bu6l8jp4tthm",

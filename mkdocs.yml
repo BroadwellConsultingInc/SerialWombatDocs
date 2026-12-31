@@ -86,8 +86,39 @@ nav:
 - serial-wombat-18ab-throughput-management/index.md
 - serial-wombat-panel-application/index.md
 - serial-wombat-widgets/index.md
-- sample-projects/index.md
-- serial-wombat-board-variants/index.md
+- Sample Projects:
+  - projects/index.md
+  - projects/model-elevator/index.md
+  - projects/elegoo-printer-dashboard/index.md
+  - projects/cyd-6dof-robot-arm/index.md
+  - projects/cheap-yellow-display/index.md
+  - projects/micropython-midi-buzz/index.md
+  - projects/mecanum-robot-bridge/index.md
+  - projects/flysky-fs-ia6b/index.md
+  - projects/railroad-gate-servo/index.md
+  - projects/motorcycle-gauges/index.md
+  - projects/rotary-encoder-sh1106/index.md
+  - projects/df-robot-player/index.md
+  - projects/windows-cpu-meter/index.md
+  - projects/kickstarter-dashboard/index.md
+  - projects/liquid-level/index.md
+  - projects/diy-more-6dof-robot-arm/index.md
+  - projects/slinky-length/index.md
+- Serial Wombat Board Variants:
+  - boards/index.md
+  - boards/pcb0023/index.md
+  - boards/pcb0029/index.md
+  - boards/pcb0030/index.md
+  - boards/pcb0031/index.md
+  - boards/pcb0034/index.md
+  - boards/pcb0035/index.md
+  - boards/pcb0036/index.md
+  - boards/pcb0037/index.md
+  - boards/pcb0038/index.md
+  - boards/pcb0041/index.md
+  - boards/pcb0042/index.md
+  - boards/pcb0046/index.md
+  - boards/pcb0048/index.md
 - protocol-analyzer/index.md
 - troubleshooting/index.md
 - resources/index.md

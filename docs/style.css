@@ -14,3 +14,8 @@
 .guide .contents .depth1{font-weight:700;margin-top:.8em}
 .guide .contents .depth2{padding-left:1.25em}
 .guide .contents .depth3{padding-left:2.5em;font-size:.9em}
+.guide .chapter-index ul{margin:1.25rem 0;padding:0;list-style:none;border-top:1px solid #ccdadd}
+.guide .chapter-index li{margin:0;border-bottom:1px solid #ccdadd}
+.guide .chapter-index a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.68rem .4rem;font-weight:500}
+.guide .chapter-index a::after{content:"›";font-size:1.25rem;line-height:1}
+.guide .chapter-index a:is(:hover,:focus-visible){background:#eef8f7}

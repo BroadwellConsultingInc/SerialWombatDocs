@@ -194,11 +194,25 @@ root=Path('docs')
 (root/'assets').mkdir(parents=True,exist_ok=True)
 for name,data in images:
     (root/'assets'/name).write_bytes(data)
+# Use the source headings as the landing page navigation for split chapters.
+children = collections.defaultdict(list)
+for child in entries.values():
+    if child['level']==1:
+        chapter=child
+    elif child['level']==2 and child['kind']=='Page' and chapter.get('indexChildren'):
+        children[chapter['url']].append(child)
+
 for entry in entries.values():
     if entry['kind']!='Page':continue
     dest=root/entry['url'].strip('/')/'index.md'
     dest.parent.mkdir(parents=True,exist_ok=True)
     body='\n'.join(pages[entry['url']])
+    if children[entry['url']]:
+        items=[]
+        for child in children[entry['url']]:
+            url=posixpath.relpath(child['url'],entry['url'])+'/'
+            items.append(f'<li><a href="{esc(url)}">{esc(child["title"])}</a></li>')
+        body+='\n<nav class="chapter-index"><ul>'+''.join(items)+'</ul></nav>'
     meta=yaml.safe_dump({'title':entry['title']},allow_unicode=True)
     dest.write_text('---\n'+meta+'---\n\n<div class="guide">\n'+body+'\n</div>\n',encoding='utf8')
 config={'site_name':registry['entries'][0]['title'],'theme':{'name':'material','font':False,'icon':{'logo':'material/chip'},'features':['navigation.indexes','navigation.top'],'palette':{'primary':'custom','accent':'teal'}},'extra_css':['style.css'],'nav':nav}
